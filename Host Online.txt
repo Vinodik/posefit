@@ -1,0 +1,12 @@
+Host Online:
+cd C:\Users\vinod\Downloads\posefit-source
+npm run dev -- --host
+
+offline build:
+cd "C:\Users\vinod\Downloads\posefit-source"
+dir
+npm install
+npm run build
+cd android
+./gradlew clean
+.\gradlew.bat assembleDebug
